@@ -1,13 +1,10 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
-
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.9.36">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-
-
-<title>FAQs – LISSY User Guide</title>
+<title>Import Data – LISSY User Guide</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -23,8 +20,42 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
-
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
@@ -33,6 +64,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../stata-users/datasets_and_vars.html" rel="next">
+<link href="../stata-users/method2.html" rel="prev">
 <link href="../images/main.jpg" rel="icon" type="image/jpeg">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -43,8 +76,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-10097104095abffb620768ae092cce97.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script id="quarto-search-options" type="application/json">{
+<link href="../site_libs/bootstrap/bootstrap-10097104095abffb620768ae092cce97.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
@@ -70,18 +102,12 @@ ul.task-list li input[type="checkbox"] {
     "search-submit-button-title": "Submit",
     "search-label": "Search"
   }
-}</script>
-
-
-<link rel="stylesheet" href="../styles.css">
+}</script><link rel="stylesheet" href="../styles.css">
 </head>
-
-<body class="nav-fixed quarto-light">
+<body class="nav-sidebar floating nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
-      <div class="navbar-container container-fluid">
+  <header id="quarto-header" class="headroom fixed-top"><nav class="navbar navbar-expand-lg " data-bs-theme="dark"><div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">LISSY User Guide</span>
@@ -93,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
+<li class="nav-item">
     <a class="nav-link" href="../getting-started/index.html"> 
 <span class="menu-text">Getting Started</span></a>
   </li>  
@@ -102,7 +128,7 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">R Users</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../stata-users/index.html"> 
+    <a class="nav-link active" href="../stata-users/index.html" aria-current="page"> 
 <span class="menu-text">Stata Users</span></a>
   </li>  
   <li class="nav-item">
@@ -114,8 +140,8 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Advanced Uses</span></a>
   </li>  
 </ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
+<ul class="navbar-nav navbar-nav-scroll ms-auto">
+<li class="nav-item compact">
     <a class="nav-link" href="../#" target="_blank"> <i class="bi bi-clipboard-check" role="img" aria-label="Beta feedback survey">
 </i> 
 <span class="menu-text"></span></a>
@@ -129,41 +155,169 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Citations</span></a>
   </li>  
 </ul>
-          </div> <!-- /navcollapse -->
+</div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
       </div> <!-- /container-fluid -->
-    </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+    </nav><nav class="quarto-secondary-nav"><div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <a class="flex-grow-1 no-decor" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+          <h1 class="quarto-secondary-nav-title">Import Data</h1>
+        </a>     
+    </div>
+  </nav></header><!-- content --><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto"><div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Overview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Import Data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/method1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Method 1: lissyuse</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/method2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Method 2: use</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/rep_weights.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Replicate Weights Files</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/datasets_and_vars.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Datasets and Variables</span></a>
+  </div>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">Describing Data</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/dd_catg_vars.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Categorical Variables</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/dd_cont_vars.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Continuous Variables</span></a>
+  </div>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Data Handling</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/dh_catg_vars.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Recoding Categories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/dh_inc_prep.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preparing Monetary Variables</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/dh_weights_stata.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Using Weights</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/dh_ppp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Currency and Price Level Adjustments</span></a>
+  </div>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">Structuring Results for Analysis</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/tidy_exp_to_csv.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Spreadsheet-Ready Results</span></a>
+  </div>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Plotting</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../stata-users/tidy_plots.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plotting in LISSY</span></a>
+  </div>
+</li>
+      </ul>
+</li>
+    </ul>
+</div>
+</nav><div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="99">
-    <h2 id="toc-title">On this page</h2>
+        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="99"><h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#contact-support" id="toc-contact-support" class="nav-link active" data-scroll-target="#contact-support">How to Contact User Support</a></li>
-  <li><a href="#software-files-data-access" id="toc-software-files-data-access" class="nav-link" data-scroll-target="#software-files-data-access">Software, Files &amp; Data Access</a>
-  <ul class="collapse">
-  <li><a href="#which-versions-of-the-statistical-packages-are-available-in-lissy" id="toc-which-versions-of-the-statistical-packages-are-available-in-lissy" class="nav-link" data-scroll-target="#which-versions-of-the-statistical-packages-are-available-in-lissy">Which versions of the statistical packages are available in LISSY?</a></li>
-  <li><a href="#may-i-use-external-files-within-lissy" id="toc-may-i-use-external-files-within-lissy" class="nav-link" data-scroll-target="#may-i-use-external-files-within-lissy">May I use external files within LISSY?</a></li>
-  <li><a href="#can-i-add-an-r-package-or-a-stata-.ado-file" id="toc-can-i-add-an-r-package-or-a-stata-.ado-file" class="nav-link" data-scroll-target="#can-i-add-an-r-package-or-a-stata-.ado-file">Can I add an R package or a Stata .ado file?</a></li>
-  <li><a href="#can-i-access-a-previous-version-of-a-dataset-for-replication-purposes" id="toc-can-i-access-a-previous-version-of-a-dataset-for-replication-purposes" class="nav-link" data-scroll-target="#can-i-access-a-previous-version-of-a-dataset-for-replication-purposes">Can I access a previous version of a dataset for replication purposes?</a></li>
-  <li><a href="#are-there-other-ways-to-access-lis-microdata" id="toc-are-there-other-ways-to-access-lis-microdata" class="nav-link" data-scroll-target="#are-there-other-ways-to-access-lis-microdata">Are there other ways to access LIS microdata?</a></li>
-  </ul></li>
-  <li><a href="#forbidden-words" id="toc-forbidden-words" class="nav-link" data-scroll-target="#forbidden-words">Forbidden Words</a></li>
-  <li><a href="#messages-you-may-receive" id="toc-messages-you-may-receive" class="nav-link" data-scroll-target="#messages-you-may-receive">Messages You May Receive</a></li>
-  </ul>
-</nav>
+<li><a href="#rep_wgt_in_stata" id="toc-rep_wgt_in_stata" class="nav-link active" data-scroll-target="#rep_wgt_in_stata">Importing replicate weights in LWS</a></li>
+  </ul></nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">FAQs</h1>
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block default"><div class="quarto-title">
+<h1 class="title d-none d-lg-block">Import Data</h1>
 </div>
 
 
@@ -177,146 +331,21 @@ ul.task-list li input[type="checkbox"] {
   
 
 
-</header>
+</header><section id="rep_wgt_in_stata" class="level1"><h1>Importing replicate weights in LWS</h1>
+<p>For LWS datasets, a third file is available, identified by the suffix <strong>r</strong> (e.g.&nbsp;<code>us22r</code>). It contains columns with the so-called <strong>replicate weights</strong>, whose number and availability vary by dataset.</p>
+<p>Replicate weights are used to estimate the <strong>uncertainty</strong> of your results (standard errors, confidence intervals), not the estimates themselves. The idea is simple: instead of one weight per household, the survey provider supplies many alternative versions of the weights, each one built by resampling or re-adjusting the sample. You then compute your statistic once with the main weight (your point estimate) and once with each replicate weight. The variability across those replicate results reflects the sampling variability that standard formulas would miss under a complex survey design.</p>
+<p>In practice, whenever a LWS user wants to include replicate weights in an analysis, they need to import the file with the <code>use</code> command and merge it with the LWS microdata of the respective country and year, using the household identifier <code>hid</code>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode stata code-with-copy"><code class="sourceCode stata"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>lissyuse, <span class="kw">cc</span>(us22) lws hvars(hid dnw inum cname dname <span class="fu">year</span>) </span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="kw">merge</span> <span class="fu">m</span>:1 hid <span class="kw">using</span> <span class="ot">$us22r</span>, <span class="kw">assert</span>(<span class="fu">match</span> master) <span class="kw">keep</span>(<span class="fu">match</span>) nogen</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="kw">display</span> c(<span class="kw">k</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>The merged data frame contains all the original columns plus the replicate weight columns, which is why the number of columns is much larger than in the original microdata.</p>
 
 
-<section id="contact-support" class="level2">
-<h2 class="anchored" data-anchor-id="contact-support">How to Contact User Support</h2>
-<p>For any specific issue not addressed on this page, please contact <a href="mailto:usersupport@lisdatacenter.org">usersupport@lisdatacenter.org</a>.</p>
-<p>When the issue is related to LISSY, please provide the following information wherever possible:</p>
-<ol type="1">
-<li>The type of access used (web-based Job Submission Interface vs.&nbsp;email)</li>
-<li>The network and operating system from which you attempted to access LISSY (e.g.&nbsp;Princeton University on Windows 7 64-bit)</li>
-<li>A description of the exact stage at which the issue occurs (screenshots are welcome)</li>
-<li>The error message received, if any</li>
-<li>The date and time when the problem occurred</li>
-<li>If the problem is related to a specific job, the job number</li>
-</ol>
-</section>
-<section id="software-files-data-access" class="level2">
-<h2 class="anchored" data-anchor-id="software-files-data-access">Software, Files &amp; Data Access</h2>
-<section id="which-versions-of-the-statistical-packages-are-available-in-lissy" class="level3">
-<h3 class="anchored" data-anchor-id="which-versions-of-the-statistical-packages-are-available-in-lissy">Which versions of the statistical packages are available in LISSY?</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Package</th>
-<th>Version</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>R</td>
-<td>4.4.2</td>
-</tr>
-<tr class="even">
-<td>SAS</td>
-<td>9.4</td>
-</tr>
-<tr class="odd">
-<td>SPSS</td>
-<td>22</td>
-</tr>
-<tr class="even">
-<td>Stata</td>
-<td>19.0</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="may-i-use-external-files-within-lissy" class="level3">
-<h3 class="anchored" data-anchor-id="may-i-use-external-files-within-lissy">May I use external files within LISSY?</h3>
-<p>Yes, but only after review. Send your request, with the file attached, to <a href="#contact-support">User Support</a>. If the file meets security standards, you will receive an email with instructions on how to access it.</p>
-</section>
-<section id="can-i-add-an-r-package-or-a-stata-.ado-file" class="level3">
-<h3 class="anchored" data-anchor-id="can-i-add-an-r-package-or-a-stata-.ado-file">Can I add an R package or a Stata .ado file?</h3>
-<p>Not directly. R packages and Stata ado files can only be installed by LIS staff. Please contact <a href="#contact-support">User Support</a> to request an installation.</p>
-</section>
-<section id="can-i-access-a-previous-version-of-a-dataset-for-replication-purposes" class="level3">
-<h3 class="anchored" data-anchor-id="can-i-access-a-previous-version-of-a-dataset-for-replication-purposes">Can I access a previous version of a dataset for replication purposes?</h3>
-<p>Yes, in some cases. LIS keeps an archive of earlier dataset versions, but it applies <strong>only to datasets revised after May/June 2019</strong> and is intended <strong>exclusively for peer review or for replicating published results</strong>. Access is granted for a maximum of two weeks.</p>
-<p>To request it, write to <a href="#contact-support">User Support</a> and specify:</p>
-<ul>
-<li>The database (LIS or LWS)</li>
-<li>The statistical package used (Stata, R, SAS, or SPSS)</li>
-<li>The date on which you accessed the dataset(s) and ran your analysis</li>
-</ul>
-<p>You will receive an email with instructions on how to access the pre-revised datasets.</p>
-<p>For datasets following the <strong>2011 Template</strong> (the last version on LISSY before May 2019 for LIS and mid-June 2019 for LWS), select the project <code>LISPRE</code> for the LIS database or <code>LWSPRE</code> for the LWS database.</p>
-</section>
-<section id="are-there-other-ways-to-access-lis-microdata" class="level3">
-<h3 class="anchored" data-anchor-id="are-there-other-ways-to-access-lis-microdata">Are there other ways to access LIS microdata?</h3>
-<p>LISSY is the standard route, and the microdata cannot be downloaded. Two alternatives exist for researchers who meet the eligibility conditions:</p>
-<ul>
-<li><strong>SafePod Network (UK).</strong> Eligible UK-based researchers can access LIS data from secure SafePods hosted at participating universities. Approval is based on a short project description. See <a href="https://www.lisdatacenter.org/news-and-events/lis-joins-the-uk-safepod-network-spn/">LIS joins the UK SafePod Network</a>.</li>
-<li><strong>Visiting programmes (Luxembourg).</strong> Visitors are hosted on site and work with the microdata on a secure computer without internet access. See the <a href="https://www.lisdatacenter.org/?p=171">Visiting Scholars Program</a>, and the calls for the LIS(2)ER research stays run jointly with LISER.</li>
-</ul>
-</section>
-</section>
-<section id="forbidden-words" class="level2">
-<h2 class="anchored" data-anchor-id="forbidden-words">Forbidden Words</h2>
-<p>LISSY automatically applies pre- and post-processing checks to make sure data confidentiality is never breached. Some commands trigger security alerts, for example syntax that displays frequencies on continuous variables or that would print individual records. Do not include the following commands in your job:</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 31%">
-<col style="width: 68%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Package</th>
-<th>Forbidden commands</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>SAS</td>
-<td><code>print</code>, <code>NOXWAIT</code>, <code>NOXSYNC</code></td>
-</tr>
-<tr class="even">
-<td>SPSS</td>
-<td><code>print</code></td>
-</tr>
-<tr class="odd">
-<td>Stata</td>
-<td><code>list</code>, <code>erase</code>, <code>rm</code>, <code>pwd</code>, <code>cd</code>, <code>rmdir</code>, <code>type</code>, <code>dir</code>, <code>ls</code></td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="messages-you-may-receive" class="level2">
-<h2 class="anchored" data-anchor-id="messages-you-may-receive">Messages You May Receive</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Message</th>
-<th>What it means</th>
-<th>What to do</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><em>set for review</em></td>
-<td>LISSY detected a potentially suspicious job and moved it to a security area for manual review.</td>
-<td>Remove any syntax that could print variables, in any language. Reviewed jobs take time, so do not resubmit the same job until it has been handled.</td>
-</tr>
-<tr class="even">
-<td><em>handling listing</em> or <em>job has been automatically killed</em></td>
-<td>The output was too long, which is the most common cause.</td>
-<td>Split your code into several shorter jobs, combine fewer datasets per run, and shorten outputs (SAS: <code>OPTIONS nosource nonotes</code>; Stata: <code>nolog</code>, <code>quietly</code> or <code>noisily</code>).</td>
-</tr>
-<tr class="odd">
-<td><em>Could not connect to the server</em></td>
-<td>LISSY is temporarily down.</td>
-<td>Try again later. If the problem persists, contact <a href="#contact-support">User Support</a>.</td>
-</tr>
-</tbody>
-</table>
-
-
-</section>
-
-</main> <!-- /main -->
-<script id="quarto-html-after-body" type="application/javascript">
+</section></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
     const anchorJS = new window.AnchorJS();
@@ -715,10 +744,19 @@ ul.task-list li input[type="checkbox"] {
       }
     }
   });
-  </script>
+  </script><nav class="page-navigation"><div class="nav-page nav-page-previous">
+      <a href="../stata-users/method2.html" class="pagination-link" aria-label="Method 2: use">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Method 2: use</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../stata-users/datasets_and_vars.html" class="pagination-link" aria-label="Datasets and Variables">
+        <span class="nav-page-text">Datasets and Variables</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
 </div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
+<footer class="footer"><div class="nav-footer">
     <div class="nav-footer-left">
 <p>© Luxembourg Income Study, 2026</p>
 </div>   
@@ -729,10 +767,7 @@ ul.task-list li input[type="checkbox"] {
 <p>This website was built using <a href="https://quarto.org/">Quarto</a>.</p>
 </div>
   </div>
-</footer>
-<script src="../assets/foldable.js"></script>
-
-
+</footer><script src="../assets/foldable.js"></script>
 
 
 </body></html>

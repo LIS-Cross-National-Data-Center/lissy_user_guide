@@ -83,6 +83,8 @@ website:
               href: r-users/method1.qmd 
             - text: "Method 2: read.LIS()"
               href: r-users/method2.qmd
+            - text: "Replicate Weights Files" 
+              href: r-users/rep_weights.qmd
             - text: "Country Codes and Variables"
               href: r-users/ccyy_vars.qmd 
             - text: "Bonus: lists over data.frames ?"
@@ -132,6 +134,8 @@ website:
               href: stata-users/method1.qmd
             - text: "Method 2: use"
               href: stata-users/method2.qmd
+            - text: "Replicate Weights Files" 
+              href: stata-users/rep_weights.qmd  
             - text: "Datasets and Variables"
               href: stata-users/datasets_and_vars.qmd
 

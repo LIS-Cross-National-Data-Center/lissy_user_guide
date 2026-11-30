@@ -124,7 +124,7 @@ codebook, compact
 
 To import LWS or LCS data, one would need to change the selection in the <b>Project</b> drop-down menu, and add the `lws` or `lcs` options accordingly as exemplified in the snippet below.
 
-![](/images/project_lws.png){fig-align="center"}
+![](/images/project_lws_stata.png){fig-align="center"}
 
 ```{stata, eval =TRUE, echo=TRUE, class.output = "foldable"}
 quietly lissyuse, iso2(it) from(2017) to(2022) lws hvars(hid dnw inum cname dname year) 

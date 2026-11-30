@@ -16,7 +16,7 @@ title: ""
 </div>
 ```
 
-![](/images/intro_console.png){fig-align="center" style="border-radius: 8px; margin: 2rem 0; box-shadow: 0 4px 24px rgba(0,0,0,0.10);"}
+![](/images/intro_console_2.png){fig-align="center" style="border-radius: 8px; margin: 2rem 0; box-shadow: 0 4px 24px rgba(0,0,0,0.10);"}
 
 ```{=html}
 <div class="paths-row">

@@ -1,0 +1,34 @@
+---
+title: "Import Data"
+---
+
+```{r, include=FALSE}
+source("../src/stata_machine.R")
+library(Statamarkdown)
+stataexe <- get_stata_machine_path()
+knitr::opts_chunk$set(engine.path=list(stata=stataexe))
+```
+
+```{stata, echo = FALSE, results = "hide", collectcode = TRUE}
+do "../src/lissyuse.do"
+```
+
+
+# Importing replicate weights in LWS {#rep_wgt_in_stata}
+
+For LWS datasets, a third file is available, identified by the suffix **r** (e.g. `us22r`). It contains columns with the so-called **replicate weights**, whose number and availability vary by dataset. 
+
+Replicate weights are used to estimate the **uncertainty** of your results (standard errors, confidence intervals), not the estimates themselves. The idea is simple: instead of one weight per household, the survey provider supplies many alternative versions of the weights, each one built by resampling or re-adjusting the sample. You then compute your statistic once with the main weight (your point estimate) and once with each replicate weight. The variability across those replicate results reflects the sampling variability that standard formulas would miss under a complex survey design.
+
+In practice, whenever a LWS user wants to include replicate weights in an analysis, they need to import the file with the `use` command and merge it with the LWS microdata of the respective country and year, using the household identifier `hid`.
+
+```{stata, eval =FALSE, echo=TRUE}
+lissyuse, cc(us22) lws hvars(hid dnw inum cname dname year) 
+
+merge m:1 hid using $us22r, assert(match master) keep(match) nogen
+
+display c(k)
+
+```
+
+The merged data frame contains all the original columns plus the replicate weight columns, which is why the number of columns is much larger than in the original microdata.

@@ -31,7 +31,7 @@ Thank you,
 [your name]
 ```
 
-## Replications with Revised Data {#replications}
+## Replications with Archived Data {#replications}
 
 *Applies only to datasets revised after May/June 2019, and for journal review purposes only.*
 
