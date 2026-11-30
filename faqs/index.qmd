@@ -28,15 +28,15 @@ When the issue is related to LISSY, please provide the following information whe
 
 ### May I use external files within LISSY?
 
-Yes, but only after review. See [here](#external_files) for more instructions. 
+Yes, but only after review. See [here](/advanced_uses/advanced-uses.html#external_files) for more instructions. 
 
 ### Can I add an R package or a Stata .ado file?
 
-Yes, but not directly. See [here](#additional_packages) how to request them. 
+Yes, but not directly. See [here](/advanced_uses/advanced-uses.html#additional_packages) how to request them. 
 
 ### Can I access a previous version of a dataset for replication purposes?
 
-Yes, but for journal review purposes only. See [here](#additional_packages) for more instructions. 
+Yes, but for journal review purposes only. See [here](/advanced_uses/advanced-uses.html#replications) for more instructions. 
 
 ### Are there other ways to access LIS microdata?
 
