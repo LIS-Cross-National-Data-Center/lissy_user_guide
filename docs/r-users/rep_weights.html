@@ -344,7 +344,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 </header><section id="rep_wgt_in_R" class="level1"><h1>Importing replicate weights in LWS</h1>
-<p>For some LWS datasets, a third file is available, identified by the suffix <strong>r</strong> (e.g.&nbsp;<code>us22r</code>). It contains columns with the so-called <strong>replicate weights</strong>.</p>
+<p>For LWS datasets, a third file is available, identified by the suffix <strong>r</strong> (e.g.&nbsp;<code>us22r</code>). It contains columns with the so-called <strong>replicate weights</strong>, whose number and availability vary by dataset.</p>
 <p>Replicate weights are used to estimate the <strong>uncertainty</strong> of your results (standard errors, confidence intervals), not the estimates themselves. The idea is simple: instead of one weight per household, the survey provider supplies many alternative versions of the weights, each one built by resampling or re-adjusting the sample. You then compute your statistic once with the main weight (your point estimate) and once with each replicate weight. The variability across those replicate results reflects the sampling variability that standard formulas would miss under a complex survey design.</p>
 <p>In practice, whenever a LWS user wants to include replicate weights in an analysis, they need to import the file with <code>read.LIS()</code> and merge it with the LWS microdata of the respective country and year, using the household identifier <code>hid</code>.</p>
 <div class="cell">

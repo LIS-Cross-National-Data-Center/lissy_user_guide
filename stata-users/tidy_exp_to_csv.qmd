@@ -10,8 +10,9 @@ knitr::opts_chunk$set(engine.path=list(stata=stataexe))
 ```
 
 ```{stata, echo = FALSE, results = "hide", collectcode = TRUE}
+do "../src/adopaths.do"
 do "../src/lissyuse.do"
-do "../src/lissy_user_guide_percentils.do"
+*do "../src/lissy_user_guide_percentils.do"
 global myincl "../src"
 ```
 

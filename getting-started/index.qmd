@@ -93,17 +93,28 @@ title: ""
 
     <div class="gs-res-card">
       <div class="gs-res-card__title">Coverage</div>
-      <p>Countries and years covered by the <a href="https://www.lisdatacenter.org/our-data/lis-database/">LIS Database</a> and the <a href="https://www.lisdatacenter.org/our-data/lws-database/">LWS Database</a>, also available in <a href="https://www.lisdatacenter.org/wp-content/uploads/files/resources_datasets.txt">dataset format</a>.</p>
+        <ul>
+          <li><a href="https://www.lisdatacenter.org/our-data/lis-database/">LIS Database</a></li>
+          <li><a href="https://www.lisdatacenter.org/our-data/lws-database/">LWS Database</a></li>
+          <li><a href="https://www.lisdatacenter.org/our-data/luxembourg-consumption-study-lcs-database-beta-launch/">LCS Database</a></li>
+        </ul>
     </div>
 
     <div class="gs-res-card">
       <div class="gs-res-card__title">Variables</div>
-      <p><a href="https://www.lisdatacenter.org/wp-content/uploads/files/data-lis-variables.pdf">LIS variables</a> and <a href="https://www.lisdatacenter.org/wp-content/uploads/files/data-lws-variables.pdf">LWS variables</a> documentation.</p>
+        <ul>
+          <li><a href="https://www.lisdatacenter.org/wp-content/uploads/files/data-lis-variables.pdf">LIS Variables</a></li>
+          <li><a href="https://www.lisdatacenter.org/wp-content/uploads/files/data-lws-variables.pdf">LWS Variables</a></li>
+          <li><a href="https://www.lisdatacenter.org/wp-content/uploads/files/resources_BetaLCS_varlist.pdf">LCS Variables</a></li>
+        </ul>
     </div>
 
     <div class="gs-res-card">
       <div class="gs-res-card__title">Metadata tools</div>
-      <p><a href="https://www.lisdatacenter.org/frontend#/home">METIS</a> and <a href="https://comparability.lisdatacenter.org/shiny/comparability/">Compare.it</a> for exploring variable availability and comparability across waves.</p>
+        <ul>
+          <li><a href="https://www.lisdatacenter.org/frontend#/home">METIS</a></li>
+          <li><a href="https://comparability.lisdatacenter.org/shiny/comparability/">Compare.it</a></li>
+        </ul>
     </div>
 
   </div>
