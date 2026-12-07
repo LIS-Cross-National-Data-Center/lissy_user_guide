@@ -2,14 +2,14 @@
 title: "SAS and SPSS"
 ---
 
-LISSY supports SAS (9.4) and SPSS (22) in addition to R and Stata. 
+LISSY supports **SAS (9.4)** and **SPSS (22)** in addition to R and Stata. 
 
 Note that the user guide does not provide full coverage of SAS and SPSS workflows. The examples below are intended as a starting points.
 
 
 ## SAS
 
-Data is loaded by referencing the dataset macro provided by LISSY. The example below computes basic summary statistics on the Luxembourg 2010 household file.
+**Data is loaded** by referencing the dataset macro provided by LISSY. The example below computes basic summary statistics on the Luxembourg 2010 household file.
 
 
 ```{r, eval =FALSE, echo=TRUE}
@@ -17,7 +17,8 @@ PROC MEANS DATA=&lu10h;
 ```
 
 
-To produce and export a chart, SAS requires specifying the output file via a `FILENAME` statement before calling the graphics procedure. The `GOPTIONS` line sets the output device and format. Without this, no image will be returned by LISSY.
+
+To **produce and export a chart**, SAS requires specifying the output file via a `FILENAME` statement before calling the graphics procedure. The `GOPTIONS` line sets the output device and format. Without this, no image will be returned by LISSY.
 
 
 ```{r, eval =FALSE, echo=TRUE}
@@ -28,11 +29,33 @@ VBAR age / TYPE=percent;
 RUN;
 ```
 
+LIS provides a **file listing all datasets available** through LISSY. In SAS, you import the `.txt` version. You can also download it [here](https://www.lisdatacenter.org/wp-content/uploads/files/resources_datasets.txt).
 
+
+```{r, eval =FALSE, echo=TRUE}
+PROC IMPORT DATAFILE="&myincl.datasets.txt"
+OUT=datasets REPLACE
+DBMS=dlm;
+DELIMITER=',';
+RUN;
+```
+
+LIS also provides **PPP deflators**, used to adjust income, consumption or wealth to 2021, 2017 or 2011 USD PPPs. The import works the same way. To use another base year, replace `ppp_2021` with `ppp_2017` or `ppp_2011`. The list is also available online [here](https://www.lisdatacenter.org/resources/ppp-deflators/?highlight=ppp).
+
+
+```{r, eval =FALSE, echo=TRUE}
+PROC IMPORT DATAFILE="&myincl.ppp_2021.txt"
+OUT=ppps REPLACE
+DBMS=dlm;
+DELIMITER=',';
+RUN;
+```
+
+To learn more, see our self-teaching packages [here](https://www.lisdatacenter.org/resources/self-teaching/).
 
 ## SPSS 
 
-In SPSS, datasets are loaded using `GET FILE` with the LISSY-provided dataset macro. The example below loads the Luxembourg 2010 household file.
+In SPSS, **datasets are loaded** using `GET FILE` with the LISSY-provided dataset macro. The example below loads the Luxembourg 2010 household file.
 
 
 
@@ -41,7 +64,7 @@ get file = lu10h
 ```
 
 
-To produce a chart and export it, combine the `GRAPH` command with `OUTPUT EXPORT`. The example below produces a bar chart of relationship status by years of education and saves it as a JPEG.
+To **produce a chart and export it**, combine the `GRAPH` command with `OUTPUT EXPORT`. The example below produces a bar chart of relationship status by years of education and saves it as a JPEG.
 
 
 ```{r, eval =FALSE, echo=TRUE}
@@ -49,3 +72,5 @@ GET FILE = lu10p
 GRAPH /BAR(SIMPLE)=relation BY edyrs.
 OUTPUT EXPORT /JPG DOCUMENTFILE="mypdf\graphtestspss.jpg
 ```
+
+To learn more, see our self-teaching packages [here](https://www.lisdatacenter.org/resources/self-teaching/).

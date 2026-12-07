@@ -29,8 +29,8 @@ Yes, but for journal review purposes only. See [here](/advanced_uses/advanced-us
 
 LISSY is the standard route, and the microdata cannot be downloaded. Two alternatives exist for researchers who meet the eligibility conditions:
 
-- **SafePod Network (UK).** Eligible UK-based researchers can access LIS data from secure SafePods hosted at participating universities. Approval is based on a short project description. See [LIS joins the UK SafePod Network](https://www.lisdatacenter.org/news-and-events/lis-joins-the-uk-safepod-network-spn/).
-- **Visiting programmes (Luxembourg).** Visitors are hosted on site and work with the microdata on a secure computer. See the [Visiting Scholars Program](https://www.lisdatacenter.org/?p=171), and the calls for the LIS(2)ER research stays run jointly with LISER.
+- **SafePod Network (UK).** Eligible UK-based researchers can access LIS data from secure SafePods hosted at participating universities. Approval is based on a short project description. See [LIS joins the UK SafePod Network](https://www.lisdatacenter.org/about-lis/uk-lis-satellite-office/secure-data-access/).
+- **Visiting programmes (Luxembourg).** Visitors are hosted on site and work with the microdata on a secure computer. See the [Visiting Scholars Program](https://www.lisdatacenter.org/projects/), and the calls for the LIS(2)ER research stays run jointly with LISER.
 
 ## Forbidden Words {#forbidden-words}
 

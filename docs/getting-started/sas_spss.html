@@ -228,14 +228,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   
 
 
-</header><p>LISSY supports SAS (9.4) and SPSS (22) in addition to R and Stata.</p>
+</header><p>LISSY supports <strong>SAS (9.4)</strong> and <strong>SPSS (22)</strong> in addition to R and Stata.</p>
 <p>Note that the user guide does not provide full coverage of SAS and SPSS workflows. The examples below are intended as a starting points.</p>
 <section id="sas" class="level2"><h2 class="anchored" data-anchor-id="sas">SAS</h2>
-<p>Data is loaded by referencing the dataset macro provided by LISSY. The example below computes basic summary statistics on the Luxembourg 2010 household file.</p>
+<p><strong>Data is loaded</strong> by referencing the dataset macro provided by LISSY. The example below computes basic summary statistics on the Luxembourg 2010 household file.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>PROC MEANS DATA<span class="ot">=</span><span class="er">&amp;</span>lu10h;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>To produce and export a chart, SAS requires specifying the output file via a <code>FILENAME</code> statement before calling the graphics procedure. The <code>GOPTIONS</code> line sets the output device and format. Without this, no image will be returned by LISSY.</p>
+<p>To <strong>produce and export a chart</strong>, SAS requires specifying the output file via a <code>FILENAME</code> statement before calling the graphics procedure. The <code>GOPTIONS</code> line sets the output device and format. Without this, no image will be returned by LISSY.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>FILENAME output <span class="st">"&amp;mypdf/graphtestsas.png"</span>;</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>GOPTIONS RESET<span class="ot">=</span>ALL DEVICE<span class="ot">=</span>PNG GSFNAME<span class="ot">=</span>output GSFMODE<span class="ot">=</span>REPLACE;</span>
@@ -243,17 +243,35 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>VBAR age <span class="sc">/</span> TYPE<span class="ot">=</span>percent;</span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>RUN;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
+<p>LIS provides a <strong>file listing all datasets available</strong> through LISSY. In SAS, you import the <code>.txt</code> version. You can also download it <a href="https://www.lisdatacenter.org/wp-content/uploads/files/resources_datasets.txt">here</a>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>PROC IMPORT DATAFILE<span class="ot">=</span><span class="st">"&amp;myincl.datasets.txt"</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>OUT<span class="ot">=</span>datasets REPLACE</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>DBMS<span class="ot">=</span>dlm;</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>DELIMITER<span class="ot">=</span><span class="st">','</span>;</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>RUN;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>LIS also provides <strong>PPP deflators</strong>, used to adjust income, consumption or wealth to 2021, 2017 or 2011 USD PPPs. The import works the same way. To use another base year, replace <code>ppp_2021</code> with <code>ppp_2017</code> or <code>ppp_2011</code>. The list is also available online <a href="https://www.lisdatacenter.org/resources/ppp-deflators/?highlight=ppp">here</a>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>PROC IMPORT DATAFILE<span class="ot">=</span><span class="st">"&amp;myincl.ppp_2021.txt"</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>OUT<span class="ot">=</span>ppps REPLACE</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>DBMS<span class="ot">=</span>dlm;</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>DELIMITER<span class="ot">=</span><span class="st">','</span>;</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>RUN;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>To learn more, see our self-teaching packages <a href="https://www.lisdatacenter.org/resources/self-teaching/">here</a>.</p>
 </section><section id="spss" class="level2"><h2 class="anchored" data-anchor-id="spss">SPSS</h2>
-<p>In SPSS, datasets are loaded using <code>GET FILE</code> with the LISSY-provided dataset macro. The example below loads the Luxembourg 2010 household file.</p>
+<p>In SPSS, <strong>datasets are loaded</strong> using <code>GET FILE</code> with the LISSY-provided dataset macro. The example below loads the Luxembourg 2010 household file.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>get file <span class="ot">=</span> lu10h</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>get file <span class="ot">=</span> lu10h</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>To produce a chart and export it, combine the <code>GRAPH</code> command with <code>OUTPUT EXPORT</code>. The example below produces a bar chart of relationship status by years of education and saves it as a JPEG.</p>
+<p>To <strong>produce a chart and export it</strong>, combine the <code>GRAPH</code> command with <code>OUTPUT EXPORT</code>. The example below produces a bar chart of relationship status by years of education and saves it as a JPEG.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>GET FILE <span class="ot">=</span> lu10p</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>GRAPH <span class="sc">/</span><span class="fu">BAR</span>(SIMPLE)<span class="ot">=</span>relation BY edyrs.</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>OUTPUT EXPORT <span class="sc">/</span>JPG DOCUMENTFILE<span class="ot">=</span><span class="st">"mypdf\graphtestspss.jpg</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>GET FILE <span class="ot">=</span> lu10p</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>GRAPH <span class="sc">/</span><span class="fu">BAR</span>(SIMPLE)<span class="ot">=</span>relation BY edyrs.</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>OUTPUT EXPORT <span class="sc">/</span>JPG DOCUMENTFILE<span class="ot">=</span><span class="st">"mypdf\graphtestspss.jpg</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
+<p>To learn more, see our self-teaching packages <a href="https://www.lisdatacenter.org/resources/self-teaching/">here</a>.</p>
 
 
 </section></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
