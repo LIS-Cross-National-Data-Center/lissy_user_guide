@@ -2,19 +2,6 @@
 title: "FAQs"
 ---
 
-## How to Contact User Support {#contact-support}
-
-For any specific issue not addressed on this page, please contact [usersupport@lisdatacenter.org](mailto:usersupport@lisdatacenter.org).
-
-When the issue is related to LISSY, please provide the following information wherever possible:
-
-1. The type of access used (web-based Job Submission Interface vs. email)
-2. The network and operating system from which you attempted to access LISSY (e.g. Princeton University on Windows 7 64-bit)
-3. A description of the exact stage at which the issue occurs (screenshots are welcome)
-4. The error message received, if any
-5. The date and time when the problem occurred
-6. If the problem is related to a specific job, the job number
-
 ## Software, Files & Data Access
 
 ### Which versions of the statistical packages are available in LISSY?
@@ -43,7 +30,7 @@ Yes, but for journal review purposes only. See [here](/advanced_uses/advanced-us
 LISSY is the standard route, and the microdata cannot be downloaded. Two alternatives exist for researchers who meet the eligibility conditions:
 
 - **SafePod Network (UK).** Eligible UK-based researchers can access LIS data from secure SafePods hosted at participating universities. Approval is based on a short project description. See [LIS joins the UK SafePod Network](https://www.lisdatacenter.org/news-and-events/lis-joins-the-uk-safepod-network-spn/).
-- **Visiting programmes (Luxembourg).** Visitors are hosted on site and work with the microdata on a secure computer without internet access. See the [Visiting Scholars Program](https://www.lisdatacenter.org/?p=171), and the calls for the LIS(2)ER research stays run jointly with LISER.
+- **Visiting programmes (Luxembourg).** Visitors are hosted on site and work with the microdata on a secure computer. See the [Visiting Scholars Program](https://www.lisdatacenter.org/?p=171), and the calls for the LIS(2)ER research stays run jointly with LISER.
 
 ## Forbidden Words {#forbidden-words}
 
@@ -62,3 +49,17 @@ LISSY automatically applies pre- and post-processing checks to make sure data co
 | *set for review* | LISSY detected a potentially suspicious job and moved it to a security area for manual review. | Remove any syntax that could print variables, in any language. Reviewed jobs take time, so do not resubmit the same job until it has been handled. |
 | *handling listing* or *job has been automatically killed* | The output was too long, which is the most common cause. | Split your code into several shorter jobs, combine fewer datasets per run, and shorten outputs (SAS: `OPTIONS nosource nonotes`; Stata: `nolog`, `quietly` or `noisily`). |
 | *Could not connect to the server* | LISSY is temporarily down. | Try again later. If the problem persists, contact [User Support](#contact-support). |
+
+
+## How to Contact User Support {#contact-support}
+
+For any specific issue not addressed on this page, please contact [usersupport@lisdatacenter.org](mailto:usersupport@lisdatacenter.org).
+
+When the issue is related to LISSY, please provide the following information wherever possible:
+
+1. The type of access used (web-based Job Submission Interface vs. email)
+2. The network and operating system from which you attempted to access LISSY (e.g. Princeton University on Windows 7 64-bit)
+3. A description of the exact stage at which the issue occurs (screenshots are welcome)
+4. The error message received, if any
+5. The date and time when the problem occurred
+6. If the problem is related to a specific job, the job number

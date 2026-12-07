@@ -137,7 +137,5 @@ LISSY provides several ways to access and download your outputs:
 
 More detailed examples of structuring outputs in both [R](/r-users/tidy_exp_to_csv.html) and [Stata](/stata-users/tidy_exp_to_csv.html) will be provided throughout the remainder of this user guide.
 
-## Using External files in LISSY
 
-If you wish to merge your own personal dataset toghether with the microdata in LISSY, send your request, along with the attached file, to [usersupport\@lisdatacenter.org](mailto:usersupport@lisdatacenter.org).
 

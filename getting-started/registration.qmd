@@ -23,7 +23,7 @@ Eligibility depends on user status:
     <div class="gs-card__num gs-card__num--icon">🏛️</div>
     <div class="gs-card__body">
       <h3 class="gs-card__title">Contributing countries or institutions</h3>
-      <p class="gs-card__desc">Researchers from financially contributing countries or institutions receive unlimited access at no additional cost.</p>
+      <p class="gs-card__desc">Researchers from financially <a href="https://www.lisdatacenter.org/about-lis/contributors">contributing countries or institutions</a> receive unlimited access at no additional cost.</p>
     </div>
   </div>
 
@@ -44,14 +44,19 @@ Eligibility depends on user status:
 Eligible users must complete the **online LIS Microdata User Registration** before accessing LISSY. Approved applicants receive a user ID and password by email.
 
 - [Register for access](https://www.lisdatacenter.org/lis-luli-frontend-webapp/app/request-account-identification)
-- [Renew access](https://www.lisdatacenter.org/lis-luli-frontend-webapp/app/request-renew-identification)
-
-Access is granted for **one calendar year** and must be renewed from 1 January each year.
 
 ::: {.callout-important}
 - **Do not register twice.** If you move to a new institution, wait until renewal to update your information.
 - To change your registered email address, contact [admin@lisdatacenter.org](mailto:admin@lisdatacenter.org).
 :::
+
+- [Renew access](https://www.lisdatacenter.org/lis-luli-frontend-webapp/app/request-renew-identification)
+
+::: {.callout-warning}
+Access is granted for **one calendar year** and must be renewed from 1 January each year.
+:::
+
+
 
 
 ## Fees
