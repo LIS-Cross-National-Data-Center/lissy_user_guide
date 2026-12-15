@@ -1,0 +1,86 @@
+:root {
+  --muted: #6b7280;
+  --rule: #e5e7eb;
+}
+
+/* Headings: calmer weights, clear hierarchy by size and spacing */
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 3.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+h3 {
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin-top: 2rem;
+}
+
+/* Tables: quiet header, no heavy borders */
+table th {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Message blocks */
+.message {
+  margin: 2.5rem 0;
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--rule);
+}
+
+.message h3 {
+  margin-top: 0;
+  font-family: var(--bs-font-monospace, monospace);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.meaning,
+.action {
+  margin: 1rem 0;
+}
+
+.meaning::before,
+.action::before {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.meaning::before { content: "What it means"; }
+.action::before  { content: "What to do"; }
+
+/* Screenshots: native size, never wider than the column */
+.message img {
+  max-width: min(100%, 640px);
+  margin-top: 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+/* FAQ section: answers indented under their question */
+.faq {
+  margin-left: 1.25rem;
+}
+
+.faq h3 {
+  margin-left: -1.25rem;
+}
+
+/* Tables: remove the line above the header row */
+table,
+table > thead,
+table > thead > tr,
+table > thead > tr > th {
+  border-top: none !important;
+}
