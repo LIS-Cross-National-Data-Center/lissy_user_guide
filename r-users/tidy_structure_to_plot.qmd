@@ -17,7 +17,7 @@ In addition, a tabular structure makes the data easier to export, allowing users
 
 The function `structure_to_plot()` was designed to convert complex outputs into a format suitable for analysis and visualization. Specifically, it transforms the results produced by the `lissyrtools::run_weighted_*()` family of functions, from nested lists, **into tidy tabular data frames in long format**.
 
-To illustrate this, and to provide a visual representation of the resulting output, we present examples **using `lissyrtools` locally** with some of its embedded [sample datasets](https://lis-cross-national-data-center.github.io/lissyrtools/reference/index.html#sample-datasets). This approach reflects how a user would interact with `lissyrtools` outside of LISSY, working on their local machine, which is made possible through the inclusion of these embedded datasets.
+To illustrate this, and to provide a visual representation of the resulting output, we present examples **using `lissyrtools` locally** with some of its embedded [sample datasets](https://lis-cross-national-data-center.github.io/lissyrtools/reference/index.html#sample-datasets){target="_blank" rel="noopener noreferrer"}. This approach reflects how a user would interact with `lissyrtools` outside of LISSY, working on their local machine, which is made possible through the inclusion of these embedded datasets.
 
 
 <!-- This part is for users to run in LISSY not to be eval .....  -->

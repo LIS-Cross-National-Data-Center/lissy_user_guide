@@ -30,7 +30,7 @@ Overall, this approach supports a workflow that is more efficient, more readable
 
 <br>
 
-## 2. The [`purrr`](https://purrr.tidyverse.org/) package
+## 2. The [`purrr`](https://purrr.tidyverse.org/){target="_blank" rel="noopener noreferrer"} package
 
 **What if** `lissyrtools` **does not porvide a specific functionality required for the analysis?** This is where the **`purrr`** package, part of the tidyverse, becomes particularly useful.
 

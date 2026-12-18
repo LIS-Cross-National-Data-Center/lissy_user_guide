@@ -58,21 +58,21 @@ title: ""
     <div class="news-card__eyebrow">Latest</div>
     <h3 class="news-card__title">LIS activity</h3>
     <p class="news-card__desc">Recent news, events and announcements from the Luxembourg Income Study.</p>
-    <a class="news-card__link" href="https://www.lisdatacenter.org/news-and-events/">See news and events →</a>
+    <a class="news-card__link" href="https://www.lisdatacenter.org/news-and-events/" target="_blank" rel="noopener noreferrer">See news and events →</a>
   </div>
 
   <div class="news-card">
     <div class="news-card__eyebrow">Data</div>
     <h3 class="news-card__title">Data news</h3>
     <p class="news-card__desc">New releases, updates and highlights from the LIS and LWS databases.</p>
-    <a class="news-card__link" href="https://www.lisdatacenter.org/news-and-events/highlights/">Read data news →</a>
+    <a class="news-card__link" href="https://www.lisdatacenter.org/news-and-events/highlights/" target="_blank" rel="noopener noreferrer">Read data news →</a>
   </div>
 
   <div class="news-card">
     <div class="news-card__eyebrow">Quarterly</div>
     <h3 class="news-card__title">Newsletter</h3>
     <p class="news-card__desc">Our quarterly roundup of work, publications and upcoming events.</p>
-    <a class="news-card__link" href="https://www.lisdatacenter.org/newsletter/">Browse the newsletter →</a>
+    <a class="news-card__link" href="https://www.lisdatacenter.org/newsletter/" target="_blank" rel="noopener noreferrer">Browse the newsletter →</a>
   </div>
 
 </div>

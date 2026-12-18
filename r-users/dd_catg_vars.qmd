@@ -6,7 +6,7 @@ Being able to describe newly imported data is a critical step, particularly in a
 
 This section introduces routine coding tasks designed to **maximize descriptive insight on a variable with minimal code**. These practices help users identify patterns and inconsistencies across datasets such as: breaks in a series, shifts in the level of disaggregation, the availability of non-zero and non-missing values for income variables across countries and years, etc...
 
-In [METIS](https://www.lisdatacenter.org/frontend#/home), a substantial amount of descriptive information is already provided for each variable in a dataset, as illustrated in the figure below:
+In [METIS](https://www.lisdatacenter.org/frontend#/home){target="_blank" rel="noopener noreferrer"}, a substantial amount of descriptive information is already provided for each variable in a dataset, as illustrated in the figure below:
 
 ![](/images/lissy_codebooks.png){fig-align="center"}
 
@@ -16,11 +16,11 @@ Using `purrr::map()` together with appropriate helper functions, it becomes stra
 
 In support of this workflow, `lissyrtools` provides three useful functions:
 
-- [`run_weighted_count()`](https://lis-cross-national-data-center.github.io/lissyrtools/reference/run_weighted_count.html)
+- [`run_weighted_count()`](https://lis-cross-national-data-center.github.io/lissyrtools/reference/run_weighted_count.html){target="_blank" rel="noopener noreferrer"}
 
-- [`run_weighted_mean()`](https://lis-cross-national-data-center.github.io/lissyrtools/reference/run_weighted_mean.html)
+- [`run_weighted_mean()`](https://lis-cross-national-data-center.github.io/lissyrtools/reference/run_weighted_mean.html){target="_blank" rel="noopener noreferrer"}
 
-- [`run_weighted_percentiles()`](https://lis-cross-national-data-center.github.io/lissyrtools/reference/run_weighted_percentiles.html)
+- [`run_weighted_percentiles()`](https://lis-cross-national-data-center.github.io/lissyrtools/reference/run_weighted_percentiles.html){target="_blank" rel="noopener noreferrer"}
 
 
 We begin with *categorical* variables and how to perform exploratory and frequency analysis on them, before moving on to continuous variables. In addition to standard summary statistics such as the mean and percentiles, we will also demonstrate how to define custom functions, for instance, to compute the share of non-missing observations.

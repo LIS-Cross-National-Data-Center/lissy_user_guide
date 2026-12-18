@@ -29,7 +29,7 @@ VBAR age / TYPE=percent;
 RUN;
 ```
 
-LIS provides a **file listing all datasets available** through LISSY. In SAS, you import the `.txt` version. You can also download it [here](https://www.lisdatacenter.org/wp-content/uploads/files/resources_datasets.txt).
+LIS provides a **file listing all datasets available** through LISSY. In SAS, you import the `.txt` version. You can also download it [here](https://www.lisdatacenter.org/wp-content/uploads/files/resources_datasets.txt){target="_blank" rel="noopener noreferrer"}.
 
 
 ```{r, eval =FALSE, echo=TRUE}
@@ -40,7 +40,7 @@ DELIMITER=',';
 RUN;
 ```
 
-LIS also provides **PPP deflators**, used to adjust income, consumption or wealth to 2021, 2017 or 2011 USD PPPs. The import works the same way. To use another base year, replace `ppp_2021` with `ppp_2017` or `ppp_2011`. The list is also available online [here](https://www.lisdatacenter.org/resources/ppp-deflators/?highlight=ppp).
+LIS also provides **PPP deflators**, used to adjust income, consumption or wealth to 2021, 2017 or 2011 USD PPPs. The import works the same way. To use another base year, replace `ppp_2021` with `ppp_2017` or `ppp_2011`. The list is also available online [here](https://www.lisdatacenter.org/resources/ppp-deflators/?highlight=ppp){target="_blank" rel="noopener noreferrer"}.
 
 
 ```{r, eval =FALSE, echo=TRUE}
@@ -51,7 +51,7 @@ DELIMITER=',';
 RUN;
 ```
 
-To learn more, see our self-teaching packages [here](https://www.lisdatacenter.org/resources/self-teaching/).
+To learn more, see our self-teaching packages [here](https://www.lisdatacenter.org/resources/self-teaching/){target="_blank" rel="noopener noreferrer"}.
 
 ## SPSS 
 
@@ -73,4 +73,4 @@ GRAPH /BAR(SIMPLE)=relation BY edyrs.
 OUTPUT EXPORT /JPG DOCUMENTFILE="mypdf\graphtestspss.jpg
 ```
 
-To learn more, see our self-teaching packages [here](https://www.lisdatacenter.org/resources/self-teaching/).
+To learn more, see our self-teaching packages [here](https://www.lisdatacenter.org/resources/self-teaching/){target="_blank" rel="noopener noreferrer"}.

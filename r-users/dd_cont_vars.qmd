@@ -101,7 +101,7 @@ In [later sections](/r-users/tidy_structure_to_plot.html), we guide the user on 
 
 We close with an important note on how percentiles are estimated, as the choice of method directly affects the comparability of results with LIS official figures.
 
-LIS adopts Definition 4 from Hyndman and Fan (1996) for the computation of all percentile-based estimates, including medians, percentile ratios, poverty lines, and decile shares. Full details are available in this [LIS methodological note](https://www.lisdatacenter.org/news-and-events/note-on-percentile-methodology-used-in-lis-key-figures/).
+LIS adopts Definition 4 from Hyndman and Fan (1996) for the computation of all percentile-based estimates, including medians, percentile ratios, poverty lines, and decile shares. Full details are available in this [LIS methodological note](https://www.lisdatacenter.org/news-and-events/note-on-percentile-methodology-used-in-lis-key-figures/){target="_blank" rel="noopener noreferrer"}.
 
 The function `run_weighted_percentiles()` follows this methodology by default, so users can rely on it to produce estimates that are fully consistent with LIS standards without needing to configure anything manually.
 

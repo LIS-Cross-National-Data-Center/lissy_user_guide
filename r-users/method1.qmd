@@ -27,7 +27,7 @@ For the remainder of this guide, we will focus on **Method 1**, which imports th
 
 # Method 1: `lissyuse()`  {#import_data_r}
 
-Using the `lissyuse()` function from our in-house [lissyrtools](https://lis-cross-national-data-center.github.io/lissyrtools/) package has two main advantages:
+Using the `lissyuse()` function from our in-house [lissyrtools](https://lis-cross-national-data-center.github.io/lissyrtools/){target="_blank" rel="noopener noreferrer"} package has two main advantages:
 
 1.  Imports all datasets available, given specific ISO-2 country codes by default;
 
@@ -171,12 +171,12 @@ names(be_lcs_data[[1]])
 
 <br>
 
-## Working locally with [lissyrtools](https://lis-cross-national-data-center.github.io/lissyrtools/)
+## Working locally with [lissyrtools](https://lis-cross-national-data-center.github.io/lissyrtools/){target="_blank" rel="noopener noreferrer"}
 
-It is also possible to install the [lissyrtools](https://lis-cross-national-data-center.github.io/lissyrtools/) package locally on your machine. This helps you prototype and debug your jobs in the environment or IDE you are most used to working in. To install the package, go to the GitHub repository and follow the instructions in the [installation](https://github.com/LIS-Cross-National-Data-Center/lissyrtools#installation) section.
+It is also possible to install the [lissyrtools](https://lis-cross-national-data-center.github.io/lissyrtools/){target="_blank" rel="noopener noreferrer"} package locally on your machine. This helps you prototype and debug your jobs in the environment or IDE you are most used to working in. To install the package, go to the GitHub repository and follow the instructions in the [installation](https://github.com/LIS-Cross-National-Data-Center/lissyrtools#installation){target="_blank" rel="noopener noreferrer"} section.
 
-Once installed, the package includes [sample datasets](https://lis-cross-national-data-center.github.io/lissyrtools/reference/index.html#sample-datasets) from countries whose microdata is already publicly available. This lets you try out your jobs locally, and afterwards you only need to copy the content of your scripts into LISSY and change the countries to the ones you want to run your jobs for.
+Once installed, the package includes [sample datasets](https://lis-cross-national-data-center.github.io/lissyrtools/reference/index.html#sample-datasets){target="_blank" rel="noopener noreferrer"} from countries whose microdata is already publicly available. This lets you try out your jobs locally, and afterwards you only need to copy the content of your scripts into LISSY and change the countries to the ones you want to run your jobs for.
 
 ::: callout-tip
-For more details on working with the local version and its sample datasets, see the [local version](https://github.com/LIS-Cross-National-Data-Center/lissyrtools#local-version) section of the repository.
+For more details on working with the local version and its sample datasets, see the [local version](https://github.com/LIS-Cross-National-Data-Center/lissyrtools#local-version){target="_blank" rel="noopener noreferrer"} section of the repository.
 :::

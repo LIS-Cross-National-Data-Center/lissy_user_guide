@@ -94,26 +94,26 @@ title: ""
     <div class="gs-res-card">
       <div class="gs-res-card__title">Country Coverage</div>
         <ul>
-          <li><a href="https://www.lisdatacenter.org/our-data/lis-database/">LIS Database</a></li>
-          <li><a href="https://www.lisdatacenter.org/our-data/lws-database/">LWS Database</a></li>
-          <li><a href="https://www.lisdatacenter.org/our-data/luxembourg-consumption-study-lcs-database-beta-launch/">LCS Database</a></li>
+          <li><a href="https://www.lisdatacenter.org/our-data/lis-database/" target="_blank" rel="noopener noreferrer">LIS Database</a></li>
+          <li><a href="https://www.lisdatacenter.org/our-data/lws-database/" target="_blank" rel="noopener noreferrer">LWS Database</a></li>
+          <li><a href="https://www.lisdatacenter.org/our-data/luxembourg-consumption-study-lcs-database-beta-launch/" target="_blank" rel="noopener noreferrer">LCS Database</a></li>
         </ul>
     </div>
 
     <div class="gs-res-card">
       <div class="gs-res-card__title">Variables</div>
         <ul>
-          <li><a href="https://www.lisdatacenter.org/wp-content/uploads/files/data-lis-variables.pdf">LIS Variables</a></li>
-          <li><a href="https://www.lisdatacenter.org/wp-content/uploads/files/data-lws-variables.pdf">LWS Variables</a></li>
-          <li><a href="https://www.lisdatacenter.org/wp-content/uploads/files/resources_BetaLCS_varlist.pdf">LCS Variables</a></li>
+          <li><a href="https://www.lisdatacenter.org/wp-content/uploads/files/data-lis-variables.pdf" target="_blank" rel="noopener noreferrer">LIS Variables</a></li>
+          <li><a href="https://www.lisdatacenter.org/wp-content/uploads/files/data-lws-variables.pdf" target="_blank" rel="noopener noreferrer">LWS Variables</a></li>
+          <li><a href="https://www.lisdatacenter.org/wp-content/uploads/files/resources_BetaLCS_varlist.pdf" target="_blank" rel="noopener noreferrer">LCS Variables</a></li>
         </ul>
     </div>
 
     <div class="gs-res-card">
       <div class="gs-res-card__title">Metadata tools</div>
         <ul>
-          <li><a href="https://www.lisdatacenter.org/frontend#/home">METIS</a></li>
-          <li><a href="https://comparability.lisdatacenter.org/shiny/comparability/">Compare.it</a></li>
+          <li><a href="https://www.lisdatacenter.org/frontend#/home" target="_blank" rel="noopener noreferrer">METIS</a></li>
+          <li><a href="https://comparability.lisdatacenter.org/shiny/comparability/" target="_blank" rel="noopener noreferrer">Compare.it</a></li>
         </ul>
     </div>
 

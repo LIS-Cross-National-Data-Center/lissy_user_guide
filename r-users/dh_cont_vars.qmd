@@ -31,7 +31,7 @@ lissyuse(data = c('us18', 'se18'), vars  = 'dhi') %>%
 
 The figures reported above are not directly comparable. The large difference in magnitude, wtih Sweden appearing to have values more than five times higher than those of the United States, does not reflect real differences in income levels, but rather the fact that the **data are expressed in different national currencies**, implying the need for additional transformation steps.
 
-To address this issue, LIS provides both [CPI and PPP deflators for each country and year](https://www.lisdatacenter.org/resources/ppp-deflators). These allow users to convert values into a common, comparable scale. In practice, this process is simplified through the `lissyrtools::apply_ppp_adjustment()` function, which automatically applies the necessary transformations and enables meaningful comparisons across countries and over time.
+To address this issue, LIS provides both [CPI and PPP deflators for each country and year](https://www.lisdatacenter.org/resources/ppp-deflators){target="_blank" rel="noopener noreferrer"}. These allow users to convert values into a common, comparable scale. In practice, this process is simplified through the `lissyrtools::apply_ppp_adjustment()` function, which automatically applies the necessary transformations and enables meaningful comparisons across countries and over time.
 
 ![](/images/deflators.png){fig-align="center"}
 

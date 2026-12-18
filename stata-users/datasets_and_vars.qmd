@@ -5,7 +5,7 @@ title: "Import Data"
 
 # Datasets & Country Codes
 
-LIS provides a [downloadable file](https://www.lisdatacenter.org/wp-content/uploads/files/resources_datasets.txt?) listing all available datasets in the LIS/LWS/LCS databases:
+LIS provides a [downloadable file](https://www.lisdatacenter.org/wp-content/uploads/files/resources_datasets.txt?){target="_blank" rel="noopener noreferrer"} listing all available datasets in the LIS/LWS/LCS databases:
 
 The file includes, among other information:
 
@@ -19,7 +19,7 @@ It can be useful for quickly checking dataset availability or constructing loops
 
 
 ::: callout-tip
-Survey changes across different periods may introduce breaks in consistency, potentially affecting the availability, content, or coverage of certain variables. For more information on within-country comparability across time, we suggest users explore the [**Compare.it**](https://comparability.lisdatacenter.org/shiny/comparability/){target="_blank"} tool.
+Survey changes across different periods may introduce breaks in consistency, potentially affecting the availability, content, or coverage of certain variables. For more information on within-country comparability across time, we suggest users explore the [**Compare.it**](https://comparability.lisdatacenter.org/shiny/comparability/){target="_blank" rel="noopener noreferrer"} tool.
 :::
 
 <br>
@@ -28,12 +28,12 @@ Survey changes across different periods may introduce breaks in consistency, pot
 
 All datasets at a given level share the same set of variables. In practice, this means that even if a variable is not available in the original data provided to LIS, it will still appear in the dataset structure, filled entirely with missing values or zeros.
 
-In addition to [METIS](https://www.lisdatacenter.org/frontend#/home), LIS provides three separate variable lists, one for [LIS](https://www.lisdatacenter.org/wp-content/uploads/files/data-lis-variables.pdf), one for [LWS](https://www.lisdatacenter.org/wp-content/uploads/files/data-lws-variables.pdf), and one for [LCS](https://www.lisdatacenter.org/wp-content/uploads/files/resources_BetaLCS_varlist.pdf). These allow you to explore the available variables and make sure you do not overlook any related to your topic of interest.
+In addition to [METIS](https://www.lisdatacenter.org/frontend#/home){target="_blank" rel="noopener noreferrer"}, LIS provides three separate variable lists, one for [LIS](https://www.lisdatacenter.org/wp-content/uploads/files/data-lis-variables.pdf){target="_blank" rel="noopener noreferrer"}, one for [LWS](https://www.lisdatacenter.org/wp-content/uploads/files/data-lws-variables.pdf){target="_blank" rel="noopener noreferrer"}, and one for [LCS](https://www.lisdatacenter.org/wp-content/uploads/files/resources_BetaLCS_varlist.pdf){target="_blank" rel="noopener noreferrer"}. These allow you to explore the available variables and make sure you do not overlook any related to your topic of interest.
 <!-- the lcs link is likely to be changed. Please update afterwards. -->
 
 <br>
 
-[![](/images/lis_variable_list.png){fig-align="center"}](https://www.lisdatacenter.org/wp-content/uploads/files/data-lis-variables.pdf)
+[![](/images/lis_variable_list.png){fig-align="center"}](https://www.lisdatacenter.org/wp-content/uploads/files/data-lis-variables.pdf){target="_blank" rel="noopener noreferrer"}
 
 <br>
 

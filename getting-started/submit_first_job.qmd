@@ -35,7 +35,7 @@ Once all fields are defined, users can write or paste their script in the job ed
 ::: callout-tip
 For a smoother experience, we strongly recommend using our **Sample Files** to prototype your jobs in the editor (Stata, RStudio, etc...) you are most comfortable with. Once your code is ready and locally tested with the sample data, you can simply copy and paste it into the platform and adjust it for the real LIS microdata.
 
-Stata users can find and download the sample files [here](https://www.lisdatacenter.org/resources/self-teaching/), while R users can directly install the [lissyrtools](https://lis-cross-national-data-center.github.io/lissyrtools/) package, which already includes them. This package will be introduced in more detail in the section dedicated to R users.
+Stata users can find and download the sample files [here](https://www.lisdatacenter.org/resources/self-teaching/){target="_blank" rel="noopener noreferrer"}, while R users can directly install the [lissyrtools](https://lis-cross-national-data-center.github.io/lissyrtools/){target="_blank" rel="noopener noreferrer"} package, which already includes them. This package will be introduced in more detail in the section dedicated to R users.
 :::
 
 Once the job has been submitted, switch to the **Recent Jobs** pane, where the output of your submitted job will soon become available.

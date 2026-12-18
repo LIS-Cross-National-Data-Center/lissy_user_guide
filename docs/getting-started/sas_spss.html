@@ -243,7 +243,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>VBAR age <span class="sc">/</span> TYPE<span class="ot">=</span>percent;</span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>RUN;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>LIS provides a <strong>file listing all datasets available</strong> through LISSY. In SAS, you import the <code>.txt</code> version. You can also download it <a href="https://www.lisdatacenter.org/wp-content/uploads/files/resources_datasets.txt">here</a>.</p>
+<p>LIS provides a <strong>file listing all datasets available</strong> through LISSY. In SAS, you import the <code>.txt</code> version. You can also download it <a href="https://www.lisdatacenter.org/wp-content/uploads/files/resources_datasets.txt" target="_blank" rel="noopener noreferrer">here</a>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>PROC IMPORT DATAFILE<span class="ot">=</span><span class="st">"&amp;myincl.datasets.txt"</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>OUT<span class="ot">=</span>datasets REPLACE</span>
@@ -251,7 +251,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>DELIMITER<span class="ot">=</span><span class="st">','</span>;</span>
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>RUN;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>LIS also provides <strong>PPP deflators</strong>, used to adjust income, consumption or wealth to 2021, 2017 or 2011 USD PPPs. The import works the same way. To use another base year, replace <code>ppp_2021</code> with <code>ppp_2017</code> or <code>ppp_2011</code>. The list is also available online <a href="https://www.lisdatacenter.org/resources/ppp-deflators/?highlight=ppp">here</a>.</p>
+<p>LIS also provides <strong>PPP deflators</strong>, used to adjust income, consumption or wealth to 2021, 2017 or 2011 USD PPPs. The import works the same way. To use another base year, replace <code>ppp_2021</code> with <code>ppp_2017</code> or <code>ppp_2011</code>. The list is also available online <a href="https://www.lisdatacenter.org/resources/ppp-deflators/?highlight=ppp" target="_blank" rel="noopener noreferrer">here</a>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>PROC IMPORT DATAFILE<span class="ot">=</span><span class="st">"&amp;myincl.ppp_2021.txt"</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>OUT<span class="ot">=</span>ppps REPLACE</span>
@@ -259,7 +259,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>DELIMITER<span class="ot">=</span><span class="st">','</span>;</span>
 <span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>RUN;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>To learn more, see our self-teaching packages <a href="https://www.lisdatacenter.org/resources/self-teaching/">here</a>.</p>
+<p>To learn more, see our self-teaching packages <a href="https://www.lisdatacenter.org/resources/self-teaching/" target="_blank" rel="noopener noreferrer">here</a>.</p>
 </section><section id="spss" class="level2"><h2 class="anchored" data-anchor-id="spss">SPSS</h2>
 <p>In SPSS, <strong>datasets are loaded</strong> using <code>GET FILE</code> with the LISSY-provided dataset macro. The example below loads the Luxembourg 2010 household file.</p>
 <div class="cell">
@@ -271,7 +271,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>GRAPH <span class="sc">/</span><span class="fu">BAR</span>(SIMPLE)<span class="ot">=</span>relation BY edyrs.</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>OUTPUT EXPORT <span class="sc">/</span>JPG DOCUMENTFILE<span class="ot">=</span><span class="st">"mypdf\graphtestspss.jpg</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>To learn more, see our self-teaching packages <a href="https://www.lisdatacenter.org/resources/self-teaching/">here</a>.</p>
+<p>To learn more, see our self-teaching packages <a href="https://www.lisdatacenter.org/resources/self-teaching/" target="_blank" rel="noopener noreferrer">here</a>.</p>
 
 
 </section></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">

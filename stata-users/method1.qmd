@@ -38,7 +38,7 @@ In this guide, we focus primarily on **Method 1**, based on the `lissyuse` comma
 
 # Method 1: `lissyuse` {#import_data_stata}
 
-The [`lissyuse`](https://www.lisdatacenter.org/wp-content/uploads/files/Job%20Submission-lissyuse.pdf) command, developed in-house and pre-installed in LISSY, provides several features designed to simplify and automate the data-import process for LIS users.
+The [`lissyuse`](https://www.lisdatacenter.org/wp-content/uploads/files/Job%20Submission-lissyuse.pdf){target="_blank" rel="noopener noreferrer"} command, developed in-house and pre-installed in LISSY, provides several features designed to simplify and automate the data-import process for LIS users.
 
 Its two main advantages are:
 

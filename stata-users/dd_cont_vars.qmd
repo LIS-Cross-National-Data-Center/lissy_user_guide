@@ -107,7 +107,7 @@ We close with an important note on how percentiles are estimated, as the choice 
 
 Although percentile-based measures do not introduce fundamentally new techniques beyond those discussed above, it is important to clarify the methodology used by LIS, as this directly affects the comparability and reproducibility of results.
 
-LIS adopts Definition 4 from Hyndman and Fan (1996) for the computation of [key figures and all percentile-based estimates](https://www.lisdatacenter.org/news-and-events/note-on-percentile-methodology-used-in-lis-key-figures/), including medians, percentile ratios, poverty lines, and decile shares. The command [`percentils`](/src/percentils_help_file.pdf){target="_blank"} is a custom command that follows this methodology by default, so users can rely on it to produce estimates fully consistent with LIS standards without needing to configure anything manually.
+LIS adopts Definition 4 from Hyndman and Fan (1996) for the computation of [key figures and all percentile-based estimates](https://www.lisdatacenter.org/news-and-events/note-on-percentile-methodology-used-in-lis-key-figures/){target="_blank" rel="noopener noreferrer"}, including medians, percentile ratios, poverty lines, and decile shares. The command [`percentils`](/src/percentils_help_file.pdf){target="_blank"} is a custom command that follows this methodology by default, so users can rely on it to produce estimates fully consistent with LIS standards without needing to configure anything manually.
 
 
 ```{stata, eval =TRUE, echo=TRUE, class.output = "foldable" , collectcode=TRUE}
