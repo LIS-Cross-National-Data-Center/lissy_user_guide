@@ -2,19 +2,28 @@
 title: ""
 ---
 
-```{=html}
-<div class="hero-block">
-  <h1 class="hero-title">Welcome to LISSY</h1>
-  <p class="hero-sub">A secure remote-execution system for accessing LIS, LWS and LCS microdata from anywhere, in <strong>Stata</strong>, <strong>R</strong>, <strong>SAS</strong>, or <strong>SPSS</strong>.</p>
-  <a href="https://webui.lisdatacenter.org/userinterface/" class="hero-btn">Login to LISSY →</a>
+:::: {.hero-block}
 
+```{=html}
+<h1 class="hero-title">Welcome to LISSY</h1>
+<p class="hero-sub">A secure remote-execution system for accessing LIS, LWS and LCS microdata from anywhere, in <strong>Stata</strong>, <strong>R</strong>, <strong>SAS</strong>, or <strong>SPSS</strong>.</p>
+```
+
+::: {.content-visible when-profile="lis"}
+```{=html}
+<a href="https://webui.lisdatacenter.org/userinterface/" class="hero-btn">Login to LISSY →</a>
+```
+:::
+
+```{=html}
 <div class="feature-strip">
   <div class="feature"><i class="bi bi-lightning-charge"></i><span><strong>Real-time</strong> execution 24/7</span></div>
   <div class="feature"><i class="bi bi-shield-lock"></i><span><strong>Secure</strong> by design</span></div>
   <div class="feature"><i class="bi bi-life-preserver"></i><span><strong>Dedicated</strong> user support</span></div>
 </div>
-</div>
 ```
+
+::::
 
 ![](/images/intro_console_2.png){fig-align="center" style="border-radius: 8px; margin: 2rem 0; box-shadow: 0 4px 24px rgba(0,0,0,0.10);"}
 

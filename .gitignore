@@ -14,3 +14,7 @@ stata_dependencies_README.txt
 _dependencies.R
 
 dev_guide
+
+docs-lissy/
+_quarto-lissy.yml
+_quarto-lis.yml

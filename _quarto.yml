@@ -6,6 +6,9 @@
 project:
   type: website
   output-dir: docs
+  
+profile:
+  default: lis
 
 quarto-required: "~1.9.36"
 
